@@ -44,7 +44,7 @@ project-folder/
 
 ## 👨‍💻 Author
 
-Meet Yadav
+Piyush Yadav 
 
 ## 🎯 Learning Outcomes
 
